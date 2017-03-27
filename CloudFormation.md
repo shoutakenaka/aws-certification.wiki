@@ -2,7 +2,6 @@
 * Key-Value ペアを定義して、Fn::FindInMap で値を取得することができる
 * ユースケースとしては、リージョン名をキーにして、リージョンごとに挙動を分けるような場合 (AMI とか)。
 
-## Definition
 ```
 Mappings:
   RegionMap:

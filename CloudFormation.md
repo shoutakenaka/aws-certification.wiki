@@ -39,6 +39,39 @@ Resources:
 * [My sample template](https://github.com/shoutakenaka/aws-certification/blob/master/cfn/mapping/template.yml)
 * [AWS Document > CloudFormation > Mappings](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/mappings-section-structure.html)
 
+# スタックポリシー
+* スタックの更新保護機能。
+* 意図しない更新で、リソースの中断や置き換えが発生するのを防ぐ。
+* 特定のユーザーのみ更新を制限することはできない (Principal 自体は指定可能だが `*` しかサポートしていない)。
+* スタック更新時、一時的にスタックポリシーを上書きして、保護対象のリソースを更新することが可能。
+  * スタックポリシー自体は更新されない。あくまでも対象の更新処理の際に一時的にスタックポリシーが上書きされるだけ。
+* スタックポリシーの更新は今のところマネージメントコンソールからはできない。CLI からは可能。
+* スタックポリシーの削除は不可。制限をかけたくないなら全て Allow にするスタックポリシーを設定する。
+
+## Syntax
+```
+{
+  "Statement" : [
+    {
+      "Effect" : "Deny_or_Allow",
+      "Action" : "update_actions",
+      "Principal" : "*",
+      "Resource" : "LogicalResourceId/resource_logical_ID",
+      "Condition" : {
+        "StringEquals_or_StringLike" : {
+          "ResourceType" : [resource_type, ...]
+        }
+      }
+    }  
+  ]
+}
+```
+
+## Reference
+* [スタックポリシーを使用する](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/best-practices.html#stackpolicy)
+* [スタックのリソースが更新されないようにする](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html)
+* [set-stack-policy](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/set-stack-policy.html)
+
 # DeletionPolicy
 * スタック削除時にリソースをどうするのか制御するための属性。
 * Retain を指定すればリソースが保持される。こちらはあらゆるリソースタイプに設定可。

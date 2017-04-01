@@ -68,6 +68,7 @@ Resources:
 ```
 
 ## Reference
+* [My sample template](https://github.com/shoutakenaka/aws-certification/tree/master/cfn/stack_policy)
 * [スタックポリシーを使用する](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/best-practices.html#stackpolicy)
 * [スタックのリソースが更新されないようにする](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html)
 * [set-stack-policy](http://docs.aws.amazon.com/cli/latest/reference/cloudformation/set-stack-policy.html)

@@ -94,3 +94,22 @@ Resources:
 ## Reference
 * [My sample template](https://github.com/shoutakenaka/aws-certification/blob/master/cfn/deletion_policy/template.yml)
 * [AWS Document > CloudFormation > DeletionPolicy 属性](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/aws-attribute-deletionpolicy.html)
+
+# DependsOn
+* 特定のリソースが作成されるまで、リソースの作成をブロックすることができる。
+* スタックの更新時に、更新されたリソースに依存するリソースは自動的に更新される。
+  * *自動的に更新* とは具体的に何が起こるのか？
+  * 依存されている方のリソースが Replace で更新されても、後続のリソースが Replace されることはなかった
+  * *AWS CloudFormation は自動更新されたリソースを一切変更しませんが、リソースにスタックポリシーが関連付けられている場合は、リソースの更新を許可される必要があります。*
+  * 何もしないがスタックポリシーで更新が許可されている必要はあるということか？
+  * 検証したが、そういうことでもない (更新されたリソースに依存するリソースの更新が Deny されていても、スタックの更新は成功した）
+  * ドキュメントの間違いか？
+* 削除は DependsOn の逆順になる (他のリソースに依存しているリソースから順に削除される)。
+
+## Syntax
+```
+"DependsOn": 論理リソース ID | [論理リソース ID, ...]
+```
+
+## Reference
+* [DependsOn 属性](http://docs.aws.amazon.com/ja_jp/AWSCloudFormation/latest/UserGuide/aws-attribute-dependson.html)

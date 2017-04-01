@@ -6,3 +6,9 @@
 
 ## Reference
 * [ID プロバイダーとフェデレーション](http://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_roles_providers.html)
+
+# ウェブ ID フェデレーション
+* Login with Amazon、Facebook、Google や任意の OpenID Connect (OIDC) 互換の ID プロバイダーですでに確立した ID を使用してサインインできる
+
+## Reference
+* [ウェブ ID フェデレーションについて](http://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_roles_providers_oidc.html)

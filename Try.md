@@ -1,0 +1,1 @@
+* [ ] Create ELB with CloudFormation (specify AZ with Fn::GetAZs)

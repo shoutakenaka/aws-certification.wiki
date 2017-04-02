@@ -3,16 +3,16 @@
 * [x] S3 署名付きURL
 * [ ] S3 権限
 * [ ] Auto Scaling
-* [ ] CloudFromation RDS Retain 削除ポリシー
-* [ ] CloudFromation RDS Snapshot 削除ポリシー
-* [ ] CloudFormation アップデートポリシー
-* [ ] RDS DependsOn
-* [ ] ELB SSL termination
+* [x] CloudFromation RDS Retain 削除ポリシー
+* [x] CloudFromation RDS Snapshot 削除ポリシー
+* [x] CloudFormation アップデートポリシー
+* [x] RDS DependsOn
+* [x] ELB SSL termination
 * [ ] AWS CloudHSM
 * [ ] CloudFront (General)
-* [ ] フェデレーションログイン
+* [x] フェデレーションログイン
 * [ ] STS
-* [ ] SAMLトークンを使用したIAM認証
+* [x] SAMLトークンを使用したIAM認証
 * [ ] AWS AD (Simple AD?)
 * [ ] Kinesis (General)
 * [ ] Kinesis S3 connector

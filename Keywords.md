@@ -16,14 +16,14 @@
 * [ ] CloudFront URLパラメータ転送
 * [ ] OpsWorks (General)
 * [ ] DirectConnect (General)
-* [ ] カットオーバー
-* [ ] クロスコネクト
 * [ ] OpsWorks 自動修復機能
 * [ ] Storage Gateway
 * [ ] Workflow service
 * [ ] VPC Peer
 * [ ] SQS
 * [ ] SNS
+* [x] カットオーバー = サービスイン
+* [x] クロスコネクト (http://docs.aws.amazon.com/ja_jp/directconnect/latest/UserGuide/Colocation.html)
 * [x] CloudFormation Mappings, FindInMap
 * [x] EBSスナップショット DeletionPolicies
 * [x] S3 署名付きURL
